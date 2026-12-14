@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ASCII Art Web</title>
+</head>
+<body>
+
+    <h1>ASCII Art Generator</h1>
+
+    <form action="/ascii-art" method="POST">
+
+        <label>Enter Text:</label>
+        <br>
+        <input type="text" name="text">
+        <br><br>
+
+        <label>Select Banner:</label>
+        <br>
+
+        <input type="radio" name="banner" value="standard" checked>
+        Standard
+
+        <input type="radio" name="banner" value="shadow">
+        Shadow
+
+        <input type="radio" name="banner" value="thinkertoy">
+        Thinkertoy
+
+        <br><br>
+
+        <button type="submit">Generate</button>
+
+    </form>
+
+    <hr>
+
+    <pre>{{.Result}}</pre>
+
+</body>
+</html>
